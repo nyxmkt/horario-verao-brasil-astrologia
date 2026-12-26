@@ -1,0 +1,317 @@
+[
+  {
+    "temporada": "1931-1932",
+    "inicio": "1931-10-03",
+    "fim": "1932-03-31",
+    "decreto": "Decreto 20.466/1931",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1932-1933",
+    "inicio": "1932-10-03",
+    "fim": "1933-03-31",
+    "decreto": "Decreto 21.896/1932",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1949-1950",
+    "inicio": "1949-12-01",
+    "fim": "1950-04-16",
+    "decreto": "Decreto 27.496/1949",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1950-1951",
+    "inicio": "1950-12-01",
+    "fim": "1951-03-31",
+    "decreto": "Decreto 27.496/1949",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1951-1952",
+    "inicio": "1951-12-01",
+    "fim": "1952-03-31",
+    "decreto": "Decreto 27.496/1949",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1952-1953",
+    "inicio": "1952-12-01",
+    "fim": "1953-02-28",
+    "decreto": "Decreto 31.801/1952",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1963-1964",
+    "inicio": "1963-10-23",
+    "fim": "1964-03-01",
+    "decreto": "Decreto 52.700/1963",
+    "abrangencia": "ES, GB, MG, RJ, SP (depois todo o país)"
+  },
+  {
+    "temporada": "1965",
+    "inicio": "1965-01-31",
+    "fim": "1965-03-31",
+    "decreto": "Decreto 55.627/1965",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1965-1966",
+    "inicio": "1965-12-01",
+    "fim": "1966-03-01",
+    "decreto": "Decreto 57.303/1965",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1966-1967",
+    "inicio": "1966-11-01",
+    "fim": "1967-03-01",
+    "decreto": "Decreto 59.414/1966",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1967-1968",
+    "inicio": "1967-11-01",
+    "fim": "1968-03-01",
+    "decreto": "Decreto 61.559/1967",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1985-1986",
+    "inicio": "1985-11-02",
+    "fim": "1986-03-15",
+    "decreto": "Decreto 91.884/1985",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1986-1987",
+    "inicio": "1986-10-25",
+    "fim": "1987-02-14",
+    "decreto": "Decreto 93.316/1986",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1987-1988",
+    "inicio": "1987-10-25",
+    "fim": "1988-02-07",
+    "decreto": "Decreto 94.922/1987",
+    "abrangencia": "Todo o território nacional"
+  },
+  {
+    "temporada": "1988-1989",
+    "inicio": "1988-10-16",
+    "fim": "1989-01-29",
+    "decreto": "Decreto 96.676/1988",
+    "abrangencia": "Sul, Sudeste, Centro-Oeste, Nordeste (exceto AM/PA/AC/RO/RR/AP)"
+  },
+  {
+    "temporada": "1989-1990",
+    "inicio": "1989-10-15",
+    "fim": "1990-02-11",
+    "decreto": "Decreto 98.077/1989",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT, TO"
+  },
+  {
+    "temporada": "1990-1991",
+    "inicio": "1990-10-21",
+    "fim": "1991-02-17",
+    "decreto": "Decreto 99.530/1990",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "1991-1992",
+    "inicio": "1991-10-20",
+    "fim": "1992-02-09",
+    "decreto": "Decreto 214/1991",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "1992-1993",
+    "inicio": "1992-10-25",
+    "fim": "1993-01-31",
+    "decreto": "Decreto 640/1992",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "1993-1994",
+    "inicio": "1993-10-17",
+    "fim": "1994-02-20",
+    "decreto": "Decreto 943/1993",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT, AM (parte)"
+  },
+  {
+    "temporada": "1994-1995",
+    "inicio": "1994-10-16",
+    "fim": "1995-02-19",
+    "decreto": "Decreto 1.258/1994",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "1995-1996",
+    "inicio": "1995-10-15",
+    "fim": "1996-02-11",
+    "decreto": "Decreto 1.636/1995",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT, SE, AL, PE, PB, RN, CE, PI, MA, TO"
+  },
+  {
+    "temporada": "1996-1997",
+    "inicio": "1996-10-06",
+    "fim": "1997-02-16",
+    "decreto": "Decreto 2.005/1996",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT, TO"
+  },
+  {
+    "temporada": "1997-1998",
+    "inicio": "1997-10-06",
+    "fim": "1998-03-01",
+    "decreto": "Decreto 2.317/1997",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT, TO"
+  },
+  {
+    "temporada": "1998-1999",
+    "inicio": "1998-10-11",
+    "fim": "1999-02-21",
+    "decreto": "Decreto 2.780/1998",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT, TO"
+  },
+  {
+    "temporada": "1999-2000",
+    "inicio": "1999-10-03",
+    "fim": "2000-02-27",
+    "decreto": "Decreto 3.150/1999",
+    "abrangencia": "Sul, Sudeste, Centro-Oeste, Nordeste + RR/TO"
+  },
+  {
+    "temporada": "2000-2001",
+    "inicio": "2000-10-08",
+    "fim": "2001-02-18",
+    "decreto": "Decreto 3.592/2000",
+    "abrangencia": "Sul, Sudeste, Centro-Oeste, Nordeste + TO (NE saiu em 22/10)"
+  },
+  {
+    "temporada": "2001-2002",
+    "inicio": "2001-10-14",
+    "fim": "2002-02-17",
+    "decreto": "Decreto 3.916/2001",
+    "abrangencia": "Sul, Sudeste, Centro-Oeste, Nordeste + TO"
+  },
+  {
+    "temporada": "2002-2003",
+    "inicio": "2002-11-03",
+    "fim": "2003-02-16",
+    "decreto": "Decreto 4.399/2002",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT, TO"
+  },
+  {
+    "temporada": "2003-2004",
+    "inicio": "2003-10-19",
+    "fim": "2004-02-15",
+    "decreto": "Decreto 4.844/2003",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2004-2005",
+    "inicio": "2004-11-02",
+    "fim": "2005-02-20",
+    "decreto": "Decreto 5.223/2004",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2005-2006",
+    "inicio": "2005-10-16",
+    "fim": "2006-02-19",
+    "decreto": "Decreto 5.539/2005",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2006-2007",
+    "inicio": "2006-11-05",
+    "fim": "2007-02-25",
+    "decreto": "Decreto 5.920/2006",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2007-2008",
+    "inicio": "2007-10-14",
+    "fim": "2008-02-17",
+    "decreto": "Decreto 6.212/2007",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2008-2009",
+    "inicio": "2008-10-19",
+    "fim": "2009-02-15",
+    "decreto": "Decreto 6.558/2008",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2009-2010",
+    "inicio": "2009-10-18",
+    "fim": "2010-02-21",
+    "decreto": "Decreto 6.558/2008",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2010-2011",
+    "inicio": "2010-10-17",
+    "fim": "2011-02-20",
+    "decreto": "Decreto 6.558/2008",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2011-2012",
+    "inicio": "2011-10-16",
+    "fim": "2012-02-26",
+    "decreto": "Decreto 7.584/2011",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, BA, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2012-2013",
+    "inicio": "2012-10-21",
+    "fim": "2013-02-17",
+    "decreto": "Decreto 7.826/2012",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT, TO"
+  },
+  {
+    "temporada": "2013-2014",
+    "inicio": "2013-10-20",
+    "fim": "2014-02-16",
+    "decreto": "Decreto 8.112/2013",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2014-2015",
+    "inicio": "2014-10-19",
+    "fim": "2015-02-22",
+    "decreto": "Decreto 6.558/2008",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2015-2016",
+    "inicio": "2015-10-18",
+    "fim": "2016-02-21",
+    "decreto": "Decreto 6.558/2008",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2016-2017",
+    "inicio": "2016-10-16",
+    "fim": "2017-02-19",
+    "decreto": "Decreto 6.558/2008",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2017-2018",
+    "inicio": "2017-10-15",
+    "fim": "2018-02-18",
+    "decreto": "Decreto 6.558/2008",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT"
+  },
+  {
+    "temporada": "2018-2019",
+    "inicio": "2018-11-04",
+    "fim": "2019-02-17",
+    "decreto": "Decreto 9.242/2017",
+    "abrangencia": "RS, SC, PR, SP, RJ, ES, MG, GO, DF, MS, MT (revogado pelo Dec. 9.772/2019)"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "signo": "Áries",
+    "graus": "0°–30°",
+    "elemento": "Fogo",
+    "modalidade": "Cardinal",
+    "regente_trad": "Marte",
+    "exaltacao": "Sol (19°)",
+    "detrimento": "Vênus",
+    "queda": "Saturno"
+  },
+  {
+    "signo": "Touro",
+    "graus": "30°–60°",
+    "elemento": "Terra",
+    "modalidade": "Fixo",
+    "regente_trad": "Vênus",
+    "exaltacao": "Lua (3°)",
+    "detrimento": "Marte",
+    "queda": "—"
+  },
+  {
+    "signo": "Gêmeos",
+    "graus": "60°–90°",
+    "elemento": "Ar",
+    "modalidade": "Mutável",
+    "regente_trad": "Mercúrio",
+    "exaltacao": "—",
+    "detrimento": "Júpiter",
+    "queda": "—"
+  },
+  {
+    "signo": "Câncer",
+    "graus": "90°–120°",
+    "elemento": "Água",
+    "modalidade": "Cardinal",
+    "regente_trad": "Lua",
+    "exaltacao": "Júpiter (15°)",
+    "detrimento": "Saturno",
+    "queda": "Marte"
+  },
+  {
+    "signo": "Leão",
+    "graus": "120°–150°",
+    "elemento": "Fogo",
+    "modalidade": "Fixo",
+    "regente_trad": "Sol",
+    "exaltacao": "—",
+    "detrimento": "Saturno",
+    "queda": "—"
+  },
+  {
+    "signo": "Virgem",
+    "graus": "150°–180°",
+    "elemento": "Terra",
+    "modalidade": "Mutável",
+    "regente_trad": "Mercúrio",
+    "exaltacao": "Mercúrio (15°)",
+    "detrimento": "Júpiter",
+    "queda": "Vênus"
+  },
+  {
+    "signo": "Libra",
+    "graus": "180°–210°",
+    "elemento": "Ar",
+    "modalidade": "Cardinal",
+    "regente_trad": "Vênus",
+    "exaltacao": "Saturno (21°)",
+    "detrimento": "Marte",
+    "queda": "Sol"
+  },
+  {
+    "signo": "Escorpião",
+    "graus": "210°–240°",
+    "elemento": "Água",
+    "modalidade": "Fixo",
+    "regente_trad": "Marte",
+    "exaltacao": "—",
+    "detrimento": "Vênus",
+    "queda": "Lua"
+  },
+  {
+    "signo": "Sagitário",
+    "graus": "240°–270°",
+    "elemento": "Fogo",
+    "modalidade": "Mutável",
+    "regente_trad": "Júpiter",
+    "exaltacao": "—",
+    "detrimento": "Mercúrio",
+    "queda": "—"
+  },
+  {
+    "signo": "Capricórnio",
+    "graus": "270°–300°",
+    "elemento": "Terra",
+    "modalidade": "Cardinal",
+    "regente_trad": "Saturno",
+    "exaltacao": "Marte (28°)",
+    "detrimento": "Lua",
+    "queda": "Júpiter"
+  },
+  {
+    "signo": "Aquário",
+    "graus": "300°–330°",
+    "elemento": "Ar",
+    "modalidade": "Fixo",
+    "regente_trad": "Saturno",
+    "exaltacao": "—",
+    "detrimento": "Sol",
+    "queda": "—"
+  },
+  {
+    "signo": "Peixes",
+    "graus": "330°–360°",
+    "elemento": "Água",
+    "modalidade": "Mutável",
+    "regente_trad": "Júpiter",
+    "exaltacao": "Vênus (27°)",
+    "detrimento": "Mercúrio",
+    "queda": "Mercúrio"
+  }
+]

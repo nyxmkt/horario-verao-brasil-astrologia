@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Se utilizar esta tabela de horários de verão do Brasil em projetos de astronomia ou astrologia, cite esta referência."
+title: "Horário de Verão no Brasil (1931–2019) e Dignidades Planetárias — Base Aberta de Referência"
+version: 1.0.0
+date-released: 2026-12-26
+authors:
+  - name: "Equipe Editorial NYX"
+url: "https://nyxmkt.github.io/horario-verao-brasil-astrologia/"
+license: CC-BY-4.0
