@@ -1,0 +1,10 @@
+site_name: "Horário de Verão no Brasil (1931–2019) e Dignidades Astrológicas"
+site_description: "Base de referência aberta (CSV e JSON) com todas as 45 temporadas oficiais do horário de verão no Brasil (decretos federais e abrangência por estado) e tabela de dignidades planetá"
+site_url: https://horario-verao-brasil-astrologia.readthedocs.io/en/latest/
+repo_url: https://github.com/nyxmkt/horario-verao-brasil-astrologia
+theme:
+  name: readthedocs
+nav:
+  - Referência e Dados Abertos: index.md
+exclude_docs: |
+  /index.html
